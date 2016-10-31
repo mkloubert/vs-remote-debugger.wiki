@@ -34,4 +34,4 @@ Set information for 1: This is a test note
 
 ### Remarks
 
-The string now will be displayed when you use commands like [[list|command_favs]] or [[list|command_favs]], e.g.
+The string now will be displayed when you use commands like [[list|command_list]] or [[favs|command_favs]], e.g.
