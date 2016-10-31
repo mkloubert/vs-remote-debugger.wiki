@@ -8,7 +8,7 @@ share [$FRIENDS]*
 
 ## Description
 
-Sends the current list of favorites to one or more friend.
+Sends the current list of favorites to one or more friend with running debugger instance.
 
 ## Arguments
 
