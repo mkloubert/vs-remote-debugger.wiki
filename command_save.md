@@ -42,7 +42,6 @@ The format of auto generated file names can be defined in the `filenameFormat` p
 
 The following placeholders are supported:
 
-
 | Placeholder | Description |
 | ---- | --------- |
 | `$day` | The day between `01` and `31`. |
@@ -57,22 +56,22 @@ The following placeholders are supported:
 
 ## Examples
 
-### Load from last file with automatically created filename
+### Save with automatically created filename
 
 ```
-load
+save
 ```
 
 Possible output:
 
 ```
-Loaded 2 entries from 'm:\VS Code\proj\vs-remote-debugger\sdk\php\vsrd_favs_1477956239813.json'
+Saved favorites to 'm:\VS Code\proj\vs-remote-debugger\sdk\php\vsrd_favs_1477956239813.json'
 ```
 
-### Load using a relative path
+### Save using a relative path
 
 ```
-load favs/my_last_dump.json
+save favs/my_last_dump.json
 ```
 
 #### Remarks
@@ -102,7 +101,7 @@ The debugger uses the path from the `localSourceRoot` property of the `launch.js
 Possible output:
 
 ```
-Loaded 2 entries from 'm:\VS Code\proj\vs-remote-debugger\sdk\php\favs\my_last_dump.json'
+Saved favorites to 'm:\VS Code\proj\vs-remote-debugger\sdk\php\favs\my_last_dump.json'
 ```
 
 ### Load using an absolute path
@@ -114,5 +113,5 @@ load E:\\my_last_dump.json
 Possible output:
 
 ```
-Loaded 2 entries from 'e:\my_last_dump.json'
+Saved favorites to 'm:\\my_last_dump.json'
 ```
