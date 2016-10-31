@@ -69,7 +69,7 @@ The following 4 favorites were added: 3,4,5,6
 ### add 9, 18-20 and 23979
 
 ```
-add 9, 18-20 and 23979
+add 9,18-20,23979
 ```
 
 Possible output:
