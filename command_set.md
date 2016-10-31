@@ -14,7 +14,7 @@ Sets additional information like a "note" value for the current message.
 
 | # | Name | Description |
 | ---- | ---- | --------- |
-| 1 | $MESSAGE | the message to store |
+| 1 | $MESSAGE | The message to store |
 
 ## Remarks
 
