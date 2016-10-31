@@ -4,6 +4,13 @@
 
 Lists a number of messages.
 
+## Arguments
+
+| # | Name | Description |
+| ---- | ---- | --------- |
+| 1 | $ITEMS_TO_SKIP | Number of items to skip (default: `0`) |
+| 2 | $ITEMS_TO_DISPLAY | Number of items to display (default: `50`) |
+
 ## Examples
 
 ### List first 50 messages
