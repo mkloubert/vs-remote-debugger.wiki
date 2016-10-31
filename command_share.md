@@ -65,7 +65,7 @@ share
 Possible output:
 
 ```
-Send favorites to 'marcel' (192.168.0.102:23979)
+Send favorites to 'marcel' (192.168.0.100:23979)
 Send favorites to 'yvonne' (192.168.0.102:1781)
 Send favorites to 'tanja' (192.168.0.101:5979)
 ```
@@ -79,7 +79,7 @@ share marcel
 Possible output:
 
 ```
-Send favorites to 'marcel' (192.168.0.102:23979)
+Send favorites to 'marcel' (192.168.0.100:23979)
 ```
 
 ### Send to 'yvonne' and 'tanja'
