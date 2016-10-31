@@ -51,7 +51,7 @@ help find regex next
 Output:
 
 ```
-Opening wiki page of command 'find ': https://github.com/mkloubert/vs-remote-debugger/wiki/command_find 
+Opening wiki page of command 'find': https://github.com/mkloubert/vs-remote-debugger/wiki/command_find 
 Opening wiki page of command 'regex': https://github.com/mkloubert/vs-remote-debugger/wiki/command_regex
 Opening wiki page of command 'next': https://github.com/mkloubert/vs-remote-debugger/wiki/command_next
 ```
