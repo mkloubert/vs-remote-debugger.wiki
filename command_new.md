@@ -1,8 +1,21 @@
 [[Home]] >> [[Commands|Home#commands]] >> new
 
+## Syntax
+
+```
+new [$ITEMS_TO_SKIP] [$ITEMS_TO_DISPLAY]
+```
+
 ## Description
 
-Lists a number of messages.
+Lists a number of messages in descending order.
+
+## Arguments
+
+| # | Name | Description |
+| ---- | ---- | --------- |
+| 1 | $ITEMS_TO_SKIP | (Optional) Number of items to skip (default: `0`) |
+| 2 | $ITEMS_TO_DISPLAY | (Optional) Number of items to display (default: `50`) |
 
 ## Examples
 
