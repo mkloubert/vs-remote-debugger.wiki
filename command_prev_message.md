@@ -10,7 +10,7 @@ Jumps to previous message.
 -
 ```
 
-Output:
+Possible output:
 
 ```
 New index: 1
