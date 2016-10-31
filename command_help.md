@@ -8,7 +8,7 @@ help [$COMMANDS]*
 
 ## Description
 
-Opens the wiki page of a command with details information.
+Opens the wiki pages of one or more commands with details information.
 
 ## Arguments
 
