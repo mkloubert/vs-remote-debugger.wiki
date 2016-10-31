@@ -75,5 +75,5 @@ add 9,18-20,23979
 Possible output:
 
 ```
-The following 5 favorites were added: 9,18,20,23979
+The following 5 favorites were added: 9,18,19,20,23979
 ```
