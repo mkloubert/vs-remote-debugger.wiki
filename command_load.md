@@ -38,7 +38,7 @@ load favs/my_last_dump.json
 
 #### Remarks
 
-The debugger uses the path from the `localSourceRoot` property of the `launch.json` file:
+The debugger uses the path from the `localSourceRoot` property of the `launch.json` file as base/root directory:
 
 ```json
 {
