@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> all
 
+## Syntax
+
+```
+all
+```
+
 ## Description
 
 Adds all messages as favorites.
