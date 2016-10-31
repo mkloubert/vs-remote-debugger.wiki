@@ -15,7 +15,7 @@ Sends the current list of favorites to one or more other debugger instance.
 | # | Name | Description |
 | ---- | ---- | --------- |
 | 1 | $ADDRESS | The address of the remote debugger instance |
-| 2 | $PORT | The TCP port of the remote debugger instance. Default: `5979` |
+| 2 | $PORT | (Optional) The TCP port of the remote debugger instance. Default: `5979` |
 
 ## Examples
 
