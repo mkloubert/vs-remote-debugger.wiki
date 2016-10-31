@@ -42,7 +42,7 @@ Total number of entries: 12
      From:  '::ffff:127.0.0.1:56860' (2016-10-30 14:29:44)
 ```
 
-### Skip first 8 message
+### Skip first 8 messages
 
 ```
 list 8
