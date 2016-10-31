@@ -30,7 +30,7 @@ Possible output:
 The following 1 favorites were added: 1
 ```
 
-### add 59th
+### Add 59th
 
 ```
 add 59
@@ -42,7 +42,7 @@ Possible output:
 The following 1 favorites were added: 59
 ```
 
-### add 1 to 12
+### Add 1 to 12
 
 ```
 add 1-12
@@ -54,7 +54,7 @@ Possible output:
 The following 12 favorites were added: 1,2,3,4,5,6,7,8,9,10,11,12
 ```
 
-### add all from 3
+### Add all from 3
 
 ```
 add 3-
@@ -66,7 +66,7 @@ Possible output:
 The following 4 favorites were added: 3,4,5,6
 ```
 
-### add 9, 18-20 and 23979
+### Add 9, 18-20 and 23979
 
 ```
 add 9,18-20,23979
