@@ -14,7 +14,7 @@ Sends the current list of favorites to one or more friend.
 
 | # | Name | Description |
 | ---- | ---- | --------- |
-| 1+ | $FRIENDS | (Optional) The list of friend names separated by spaces |
+| 1+ | $FRIENDS | (Optional) The list of friend names as defined in the `launch.json` file, separated by spaces |
 
 ## launch.json
 
@@ -42,7 +42,7 @@ Sends the current list of favorites to one or more friend.
 }
 ```
 
-Each entry in the `friends`property has the following format:
+Each entry in the `friends` property has the following format:
 
 ```
 $REMOTE_ADRESS:$REMOTE_PORT[=$NAME]
