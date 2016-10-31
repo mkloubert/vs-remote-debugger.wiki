@@ -18,7 +18,7 @@ Sets additional information like a "note" value for the current message.
 
 ## Remarks
 
-You should always select the message you want to write a note to with commands like [[goto|command_goto]] before you use it.
+You should always select the message you want to write a note to with commands like [[goto|command_goto]], before you use it.
 
 ## Example
 
