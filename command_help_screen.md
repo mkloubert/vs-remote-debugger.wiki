@@ -1,0 +1,58 @@
+[[Home]] >> [[Commands|Home#commands]] >> ?
+
+## Description
+
+Shows the help screen in debugger console.
+
+## Example
+
+```
+?
+```
+
+Output:
+
+```
+ Command                                     | Description
+---------------------------------------------|-----------------------------------------------------------------------------------
+ ?                                           | Shows that help screen
+ +                                           | Goes to next entry
+ -                                           | Goes to previous entry
+ add [$INDEXES]                              | Adds the current or specific entries as favorites 
+ all                                         | Adds all entries as favorites
+ clear                                       | Removes all loaded entries and favorites
+ continue                                    | Continues debugging
+ counter [$VALUE] [pause]                    | Sets the counter value and disables "pause mode" by default
+ current                                     | Displays current index
+ debug                                       | Runs debugger itself in "debug mode"
+ disable [pause]                             | Disables the counter and disables "pause mode" by default
+ exec $COMMAND [$ARGS]                       | Executes a command of a plugin
+ favs                                        | Lists all favorites
+ find [$EXPR]                                | Starts a search for an expression inside the "Debugger" variables
+ first                                       | Jumps to first item
+ friends                                     | Displays the list of friends
+ github                                      | Opens the project page on GitHub
+ goto $INDEX                                 | Goes to a specific entry (beginning at 1)
+ history [$INDEXES]                          | Lists the logs of one or more entry
+ last                                        | Jumps to last entry
+ new [$ITEMS_TO_SKIP] [$ITEMS_TO_DISPLAY]    | Lists a number of entries (backward)
+ next                                        | Continues a "Debugger" variable search
+ nodebug                                     | Stops running debugger itself in "debug mode"
+ none                                        | Clears all favorites
+ pause                                       | Pauses debugging (skips incoming messages)
+ refresh                                     | Refreshes the view
+ regex $PATTERN                              | Starts a search inside the "Debugger" variables by using a regular expression
+ reset [pause]                               | Resets the counter with the start value from the debugger config
+                                             | and disables "pause mode" by default
+ save [$FILE]                                | Saves the favorites to a local JSON file
+ search [$EXPR]                              | Alias for "find" command
+ send $ADDR [$PORT]                          | Sends your favorites to a remote machine
+ set $TEXT                                   | Sets additional information like a "note" value for the current entry
+ share [$FRIEND]*                            | Sends your favorites to one or more friend
+ sort                                        | Sorts all entries by timestamp
+ state                                       | Displays the current debugger state
+ toggle                                      | Toggles "paused" state
+ trim                                        | Removes all entries that are NOT marked as "favorites"
+ unset [$INDEXES]                            | Removes the additional information that is stored in one or more entry
+ wait                                        | Starts waiting for an entry
+```
