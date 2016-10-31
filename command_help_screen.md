@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> ?
 
+## Syntax
+
+```
+?
+```
+
 ## Description
 
 Shows the help screen in debugger console.
