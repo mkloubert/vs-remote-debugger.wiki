@@ -36,7 +36,7 @@ The following 1 favorites were added: 1
 add 59
 ```
 
-Possible utput:
+Possible output:
 
 ```
 The following 1 favorites were added: 59
