@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> +
 
+## Syntax
+
+```
++
+```
+
 ## Description
 
 Jumps to next message.
