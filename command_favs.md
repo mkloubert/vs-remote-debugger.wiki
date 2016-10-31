@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> favs
 
+## Syntax
+
+```
+favs
+```
+
 ## Description
 
 Lists all favorites.
