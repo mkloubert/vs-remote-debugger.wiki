@@ -1,9 +1,9 @@
-[[Home]] >> [[Commands|Home#commands]] >> share
+[[Home]] >> [[Commands|Home#commands]] >> send
 
 ## Syntax
 
 ```
-share $ADDRESS [$PORT]
+send $ADDRESS [$PORT]
 ```
 
 ## Description
