@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> state
 
+## Syntax
+
+```
+state
+```
+
 ## Description
 
 Displays the current "paused" state.
