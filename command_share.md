@@ -10,6 +10,8 @@ share [$FRIENDS]*
 
 Sends the current list of favorites to one or more friend with running debugger instance.
 
+## Remarks
+
 **ATTENTION:** The remote machines MUST NOT be in "pause mode" otherwise all messages will be dropped there!
 
 ## Arguments
