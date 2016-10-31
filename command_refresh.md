@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> refresh
 
+## Syntax
+
+```
+refresh
+```
+
 ## Description
 
 Refreshes the view.
