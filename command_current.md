@@ -2,7 +2,9 @@
 
 ## Syntax
 
+```
 current
+```
 
 ## Description
 
