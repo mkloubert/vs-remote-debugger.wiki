@@ -48,7 +48,7 @@ The following placeholders are supported:
 | `$hours` | The hours between `00` and `23`. |
 | `$minutes` | The minutes between `00` and `59`. |
 | `$month` | The month between `01` and `12`. |
-| `$rand` | The random number between `0` and `597923979`. |
+| `$rand` | A random number between `0` and `597923979`. |
 | `$seconds` | The seconds between `00` and `59`. |
 | `$timestamp` | The UNIX timestamp. |
 | `$timezone` | The timezone offset in minutes. |
