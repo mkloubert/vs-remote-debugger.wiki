@@ -99,4 +99,4 @@
 | [[github|command_github]] | Opens the project page on GitHub. |
 | [[me|command_me]] | Lists all network interfaces of running local machine. |
 | [[nodebug|command_nodebug]] | Stops running debugger itself in "debug mode". |
-| [[wait|command_wait]] | Starts waiting for a new incoming message(s). |
+| [[wait|command_wait]] | Starts waiting for new incoming message(s). |
