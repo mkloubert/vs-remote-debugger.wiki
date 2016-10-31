@@ -27,6 +27,7 @@
 | Name | Description |
 | ---- | --------- |
 | [[?|command_help_screen]] | Shows the help screen in debugger console. |
+| [[help|command_help]] | Shows the wiki page of a command with detailed information. |
 
 ### Logging / notes
 
