@@ -36,6 +36,30 @@ Loaded 2 entries from 'm:\VS Code\proj\vs-remote-debugger\sdk\php\vsrd_favs_1477
 load favs/my_last_dump.json
 ```
 
+#### Remarks
+
+The debugger uses the path from the `localSourceRoot` property of the `launch.json` file:
+
+```json
+{
+    ///
+    
+    "configurations": [
+        {
+            "name": "Generic Remote Debugger",
+            "type": "vs-remote-debugger",
+            "request": "launch",
+            
+            ///
+            
+            "localSourceRoot": "${workspaceRoot}",
+            
+            ///
+        }
+    ]
+}
+```
+
 Possible output:
 
 ```
