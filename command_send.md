@@ -10,6 +10,8 @@ send $ADDRESS [$PORT]
 
 Sends the current list of favorites to one or more other debugger instance.
 
+**ATTENTION:** The remote machines MUST NOT be in "pause mode" otherwise all messages will be dropped there!
+
 ## Arguments
 
 | # | Name | Description |
