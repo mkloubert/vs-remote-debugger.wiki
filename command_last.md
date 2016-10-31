@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> last
 
+## Syntax
+
+```
+last
+```
+
 ## Description
 
 Jumps to last message.
