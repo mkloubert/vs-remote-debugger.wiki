@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> first
 
+## Syntax
+
+```
+first
+```
+
 ## Description
 
 Jumps to first message.
