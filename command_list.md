@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> list
 
+## Syntax
+
+```
+list [$ITEMS_TO_SKIP] [$ITEMS_TO_DISPLAY]
+```
+
 ## Description
 
 Lists a number of messages.
@@ -8,8 +14,8 @@ Lists a number of messages.
 
 | # | Name | Description |
 | ---- | ---- | --------- |
-| 1 | $ITEMS_TO_SKIP | Number of items to skip (default: `0`) |
-| 2 | $ITEMS_TO_DISPLAY | Number of items to display (default: `50`) |
+| 1 | $ITEMS_TO_SKIP | (Optional) Number of items to skip (default: `0`) |
+| 2 | $ITEMS_TO_DISPLAY | (Optional) Number of items to display (default: `50`) |
 
 ## Examples
 
