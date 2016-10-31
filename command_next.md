@@ -1,5 +1,11 @@
 [[Home]] >> [[Commands|Home#commands]] >> next
 
+## Syntax
+
+```
+next
+```
+
 ## Description
 
 Continues a "Debugger" variable search.
