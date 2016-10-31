@@ -50,9 +50,9 @@ $REMOTE_ADRESS:$REMOTE_PORT[=$NAME]
 
 | Argument | Description |
 | ---- | --------- |
-| $REMOTE_ADRESS | The address of the friend's _VS Code_ debugger |
-| $REMOTE_PORT | The TCP port of the friend's _VS Code_ debugger |
-| $NAME | (Optional) The self defined name of the friend. |
+| $REMOTE_ADRESS | The address of the friend's _VS Code_ debugger instance |
+| $REMOTE_PORT | The TCP port of the friend's _VS Code_ debugger instance |
+| $NAME | (Optional) The self defined name of the friend |
 
 ## Examples
 
