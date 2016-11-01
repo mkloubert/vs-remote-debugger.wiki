@@ -19,13 +19,8 @@ me
 Possible output:
 
 ```
-[1] (IPv4) 192.168.0.100 / 255.255.255.0 (01:02:03:04:05:06)
-```
-
-### Remarks
-
-Each line has the following format:
-
-```
-(ADDRESS-FAMILY) (ADDRESS) / (NET-MASK) (MAC-ADDRESS)
+Found 1 network interface
+#  Family  Address              Mask           MAC              
+-  ------  -------------------  -------------  -----------------
+1  IPv4    192.168.0.100:23979  255.255.255.0  01:02:03:04:05:06
 ```
