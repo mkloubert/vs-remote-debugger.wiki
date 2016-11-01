@@ -56,6 +56,7 @@ Output:
  plugins                                     | Lists all loaded plugins
  refresh                                     | Refreshes the view
  regex $PATTERN                              | Starts a search inside the "Debugger" variables by using a regular expression
+ remove [$INDEXES]                           | Removes one or more entry from the list of favorites
  reset [pause]                               | Resets the counter with the start value from the debugger config
                                              | and disables "pause mode" by default
  save [$FILE]                                | Saves the favorites to a local JSON file
