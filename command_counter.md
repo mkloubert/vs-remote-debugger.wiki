@@ -33,7 +33,7 @@ You can define an initial counter value in the `counter` property of `launch.jso
             
             ///
             
-            "counter": 100,
+            "counter": 700,
             
             ///
         }
@@ -54,7 +54,7 @@ counter
 Possible output:
 
 ```
-Enabled counter with 1000 and continued debugging
+Enabled counter with 700 and continued debugging
 ```
 
 ### Set and continue
@@ -78,7 +78,7 @@ counter pause
 Possible output:
 
 ```
-Enabled counter with 1234 and switch to 'pause' mode
+Enabled counter with 700 and switch to 'pause' mode
 ```
 
 ### Set and go to "pause mode"
