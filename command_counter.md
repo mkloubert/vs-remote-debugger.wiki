@@ -45,6 +45,18 @@ You can define an initial counter value in the `counter` property of `launch.jso
 
 ## Examples
 
+### Set from launch.json and continue
+
+```
+counter
+```
+
+Possible output:
+
+```
+Enabled counter with 1000 and continued debugging
+```
+
 ### Set and continue
 
 ```
@@ -55,6 +67,18 @@ Output:
 
 ```
 Enabled counter with 100 and continued debugging
+```
+
+### Set from launch.json and go to "pause mode"
+
+```
+counter pause
+```
+
+Possible output:
+
+```
+Enabled counter with 1234 and switch to 'pause' mode
 ```
 
 ### Set and go to "pause mode"
