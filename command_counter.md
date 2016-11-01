@@ -15,7 +15,7 @@ Sets the counter value and disables "pause mode" by default.
 | # | Name | Description |
 | ---- | ---- | --------- |
 | 1 | $VALUE | (Optional) The value to set. If not defined the value from `counter` property of `launch.json` file will be used. |
-| 2 | `pause` | (Optional) If defined the debugger will switch to "pause mode" |
+| 2 | `pause` | (Optional) If defined, the debugger will switch to "pause mode" after the counter as been activated |
 
 ## launch.json
 
