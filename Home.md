@@ -55,6 +55,7 @@
 | Name | Description |
 | ---- | --------- |
 | [[exec|command_exec]] | Executes a command of a plugin. |
+| [[plugins|command_plugins]] | Lists all loaded plugins. |
 
 ### Search
 
