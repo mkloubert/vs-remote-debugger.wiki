@@ -100,6 +100,7 @@
 | [[debug|command_debug]] | Runs debugger itself in "debug mode". |
 | [[donate|command_donate]] | If you like that extension, you can send me a donation via PayPal :-) |
 | [[github|command_github]] | Opens the project page on GitHub. |
+| [[issues|command_issues]] | Opens the "issues" page of the project on GitHub. |
 | [[me|command_me]] | Lists all network interfaces of running local machine. |
 | [[nodebug|command_nodebug]] | Stops running debugger itself in "debug mode". |
 | [[twitter|command_twitter]] | Opens my twitter page. |
