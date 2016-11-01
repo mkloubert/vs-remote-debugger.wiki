@@ -43,6 +43,7 @@ Output:
  goto $INDEX                                 | Goes to a specific entry (beginning at 1)
  help [$COMMANDS]                            | Opens the wiki page of one or more command with details information
  history [$INDEXES]                          | Lists the logs of one or more entry
+ issues                                      | Opens the "issues" page of the project on GitHub
  last                                        | Jumps to last entry
  list [$ITEMS_TO_SKIP] [$ITEMS_TO_DISPLAY]   | Lists a number of entries
  load [$FILE]                                | Loads entries from a local JSON file
@@ -68,7 +69,7 @@ Output:
  state                                       | Displays the current debugger state
  toggle                                      | Toggles "paused" state
  trim                                        | Removes all entries that are NOT marked as "favorites"
- twitter                                     | Opens by twitter page
+ twitter                                     | Opens my twitter page
  unset [$INDEXES]                            | Removes the additional information that is stored in one or more entry
  wait                                        | Starts waiting for an entry
 ```
