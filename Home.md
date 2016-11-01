@@ -20,6 +20,7 @@
 | [[favs|command_favs]] | Lists all favorites. |
 | [[load|command_load]] | Loads messages from a JSON file and appends them to the current list. |
 | [[none|command_none]] | Clears all favorites. |
+| [[remove|command_remove]] | Removes one or more entry from the list of favorites. |
 | [[save|command_save]] | Saves the favorites to a JSON file. |
 
 ### Help
