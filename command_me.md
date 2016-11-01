@@ -27,5 +27,5 @@ Possible output:
 Each line has the following format:
 
 ```
-(ADRESS-FAMILY) (ADDRESS) / (NET-MASK) (MAC-ADDRESS)
+(ADDRESS-FAMILY) (ADDRESS) / (NET-MASK) (MAC-ADDRESS)
 ```
