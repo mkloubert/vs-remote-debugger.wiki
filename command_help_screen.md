@@ -71,5 +71,4 @@ Output:
  trim                                        | Removes all entries that are NOT marked as "favorites"
  twitter                                     | Opens my twitter page
  unset [$INDEXES]                            | Removes the additional information that is stored in one or more entry
- wait                                        | Starts waiting for an entry
 ```
