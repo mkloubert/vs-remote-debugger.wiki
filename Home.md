@@ -104,4 +104,3 @@
 | [[me|command_me]] | Lists all network interfaces of running local machine. |
 | [[nodebug|command_nodebug]] | Stops running debugger itself in "debug mode". |
 | [[twitter|command_twitter]] | Opens my twitter page. |
-| [[wait|command_wait]] | Starts waiting for new incoming message(s). |
