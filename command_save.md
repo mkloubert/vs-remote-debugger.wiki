@@ -104,10 +104,10 @@ Possible output:
 Saved favorites to 'm:\VS Code\proj\vs-remote-debugger\sdk\php\favs\my_last_dump.json'
 ```
 
-### Load using an absolute path
+### Save using an absolute path
 
 ```
-load E:\\my_last_dump.json
+save E:\\my_last_dump.json
 ```
 
 Possible output:
