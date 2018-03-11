@@ -28,7 +28,7 @@ Displays a list of all friends
                 "192.168.0.100:23979=marcel",
                 "192.168.0.102:1781=yvonne",
                 "192.168.0.101:5979=tanja"
-           ],
+            ],
             
             ///
         }
